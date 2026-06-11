@@ -1,0 +1,9 @@
+region        = "ap-south-1"
+cidr_block    = "10.0.0.0/16"
+ami           = "ami-07a00cf47dbbc844c"
+instance_type = "t3.micro"
+bucket_name   = "s3-bucket-test-135"
+Name          = "server1"
+force_destroy = true
+public_cb     = "10.0.1.0/24"
+az            = "ap-south-1a"
